@@ -3,21 +3,19 @@
 |Version|
 |---|
 |4.0|
-1. [Hardware](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#hardware-needed)
-1. [Installation](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#installation)
-1. [Controller Configuration](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#controller-configurations)
-1. [EmulationStation](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#emulationstation)
-1. [Configure Wifi](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#configuring-wifi)
-1. [Installing Additional Emulators](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#installing-additional-emulators--ports)
-1. [Transferring Roms](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#transferring-roms)
+1. [硬件](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#hardware-needed)
+1. [安装](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#installation)
+1. [控制器配置](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#controller-configurations)
+1. [(仿真桌面)EmulationStation](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#emulationstation)
+1. [配置wifi无线网](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#configuring-wifi)
+1. [安装扩展模拟器](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#installing-additional-emulators--ports)
+1. [复制游戏ROM](https://github.com/RetroPie/RetroPie-Setup/wiki/First-Installation#transferring-roms)
 
 祝贺！ 你已经发现了retropie的精彩世界你的整个童年是触手可及！RetroPie是多个项目的组合 包括 [RetroArch](http://www.libretro.com), [EmulationStation](http://www.emulationstation.org), 和许多其他的. 
 
 个教程适合对RetroPie刚刚入门的人 RetroPie的安装是最简单的方法是安装在Raspbian操作系统-这是方法在以下指南描述的SD图像。另外，高级用户可以手动安装retropie [手动安装](https://github.com/RetroPie/RetroPie-Setup/wiki/Manual-Installation). 
 
-This guide will give you the very basics to get you up and running from a blank SD card to first boot into EmulationStation.
-
-If you hate reading then see this video. Otherwise read on! 
+这个教程适合第一次使用的人看，如果你讨厌文档可以看视频
 
 <a href="https://youtube.com/watch?v=xvYX_7iRRI0
 " target="_blank"><img src="https://i.ytimg.com/vi/xvYX_7iRRI0/maxresdefault.jpg" 
@@ -61,8 +59,8 @@ Rpi 2/3= 开机的时候会有4个树莓图案
 
 ### 安装 RetroPie 到SD卡
 
-安装系统img文件到你的SD卡中. (你需要将读卡器插到电脑上) 
-下载以下软件
+安装系统img文件到你的SD卡中. (你需要将读卡器插到电脑上) 下载以下软件
+
 1. Window系统需要用 [Win32DiskImager](http://sourceforge.net/projects/win32diskimager/) 
 2. Mac系统 [Apple Pi Baker](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/) 
 3. Linux使用 `dd` 命令 [Unetbootin](https://unetbootin.github.io/)
