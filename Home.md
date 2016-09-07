@@ -6,20 +6,22 @@
 | [**4.0**](https://retropie.org.uk/download/) |
 |[Changelog](Changelogs)|
 
-Welcome to the RetroPie-Setup wiki!
+欢迎来到 RetroPie-设置 维基百科!
 
-This wiki is supposed to be created by the users of the RetroPie setup script. Everyone can contribute to it!
+这是一个面向所有人关于RetroPie详细使用教程的维基百科,如果你有不错的教程，可以自行提交维基攻略
 
-# Getting Started
-* [First Installation](First-Installation)
-* [Setting Up Wifi](Wifi)
-* [Configuring Controllers (RetroArch)](RetroArch-Configuration)
-* [Transferring games (ROMs), and other files to RetroPie](Transferring-Roms)
+(译者:Kpa,欢迎加入QQ交流群:305782221,本人非专业翻译,翻译此文档是为了回馈大家,感谢那些帮助过我的人,和热情帮助的他人,如有不对之处请指出，多多包含!)
+
+# 如何开始
+* [第一次安装](First-Installation)
+* [设置无线网](Wifi)
+* [配置控制器 (RetroArch)](RetroArch-Configuration)
+* [复制游戏文件(ROMs), 或者其他的文件](Transferring-Roms)
 * [Scraping Games](scraper)
-* [Getting the right MAME ROMs](Managing-ROMs)
-* [Using the Runcommand Menu](runcommand)
-* [Updating RetroPie](Updating-RetroPie)
-* [Using SSH](ssh)
+* [获取正确的MAME模拟器ROM文件](Managing-ROMs)
+* [使用命令控制台](runcommand)
+* [更新 RetroPie](Updating-RetroPie)
+* [使用 SSH](ssh)
 
 # [**Emulators**](https://github.com/RetroPie/RetroPie-Setup/wiki/Supported-Systems)
 * [3do](3do) [(lr-4do)](https://github.com/libretro/4do-libretro) :small_red_triangle:
