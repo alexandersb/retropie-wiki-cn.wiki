@@ -34,7 +34,7 @@ alt="Configuration Video" width="1280" height="400" border="10" /></a>
  * USB 键盘和鼠标 (或者你可以使用SSH来设置 [SSH](ssh))
  * USB 手柄 (or you can get the [Control Block](http://blog.petrockblock.com/2014/12/29/controlblock-power-switch-and-io-for-the-raspberry-pi/) to use original SNES controllers)
 
-The simplest way to get most of these components is through a kit such as the [Canakit](http://www.amazon.com/CanaKit-Raspberry-Complete-Starter-9-Items/dp/B008XVAVAW). 
+最简单的办法就是淘宝大法好，一次买齐吧! [Canakit](http://www.amazon.com/CanaKit-Raspberry-Complete-Starter-9-Items/dp/B008XVAVAW). 
 
 ## 安装
 
